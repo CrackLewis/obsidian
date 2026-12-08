@@ -173,7 +173,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "杂项/QQ机器人/群聊机器人v2.md",
+                "file": "杂项/血族/网络协议时序.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -231,8 +231,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 281.5,
-    "collapsed": true
+    "width": 281.5
   },
   "left-ribbon": {
     "hiddenItems": {
