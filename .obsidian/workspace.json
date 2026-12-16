@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "aeb3a4dffa90146a",
+        "id": "eb6fc1d21dc8824f",
         "type": "tabs",
         "children": [
           {
-            "id": "14161376f0224193",
+            "id": "4c5d0f4f9e9d4a4d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AI/大模型应用科学/RAG/BM25.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "BM25"
+              "title": "新标签页"
             }
           }
         ]
@@ -219,11 +215,19 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "14161376f0224193",
+  "active": "ca3543a5a24243e3",
   "lastOpenFiles": [
+    "？/代理/GFW攻防/GFW检测和封锁机制.md",
+    "？/代理/GFW攻防/GFW风控规则.md",
+    "？/情报学/@情报学资料整理.md",
+    "？/情报学/情报分析心理学-CIA.md",
+    "？/身份/海外数字身份.md",
+    "？/代理/公益代理.md",
+    "编程语言/Python/Python-tkinter.md",
+    "编程语言/Python/Python-decord.md",
+    "AI/大模型应用科学/RAG/BM25.md",
     "AI/大模型应用科学/RAG/@RAG核心知识.md",
     "科研/prompts.md",
-    "AI/大模型应用科学/RAG/BM25.md",
     "杂项/血族/网络协议时序.md",
     "杂项/血族/知识库计划.md",
     "杂项/血族/命运之塔档案.md",
@@ -238,17 +242,9 @@
     "AI/大模型理论/大模型的完整推理流程.md",
     "AI/大模型理论/模型结构/大模型归一化方法.md",
     "AI/大模型理论/模型结构/Transformer基础.md",
-    "？/代理/GFW攻防/GFW检测和封锁机制.md",
     "求职/推荐算法面经.md",
-    "？/代理/GFW攻防/GFW风控规则.md",
-    "杂项/血族/资源解密逻辑.md",
-    "杂项/QQ机器人/Rookie项目/RK02-策略.md",
     "？/代理/GFW攻防",
-    "杂项/QQ机器人/Rookie项目/RK01-用户组、权限组.md",
-    "杂项/QQ机器人/群聊机器人v2.md",
     "杂项/QQ机器人/Rookie项目",
-    "AI/Agent理论和技术/Agent应用/OpenCode/00-OpenCode入门-2.0.md",
-    "AI/Agent理论和技术/Agent应用/OpenCode/X00-OpenCode入门-1.x.md",
     "？/代理/代理工具",
     "AI/大模型应用科学/RAG",
     "？/密码学",
