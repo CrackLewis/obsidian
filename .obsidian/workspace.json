@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AI/Infra/模型量化.md",
+                "file": "AI/DeepML/DeepML-深度学习.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "模型量化"
+              "title": "DeepML-深度学习"
             }
           }
         ]
@@ -144,7 +144,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "杂项/血族/命运之塔档案.md",
+                "file": "AI/DeepML/DeepML-深度学习.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -202,8 +202,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 281.5,
-    "collapsed": true
+    "width": 281.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -221,6 +220,9 @@
   },
   "active": "4c5d0f4f9e9d4a4d",
   "lastOpenFiles": [
+    "AI/DeepML/DeepML-线性代数.md",
+    "AI/DeepML/DeepML-深度学习.md",
+    "AI/Infra/模型量化.md",
     "AI/Infra/@01-AI-Infra-汇总.md",
     "？/代理/GFW攻防/GFW风控规则.md",
     "？/代理/GFW攻防/GFW检测和封锁机制.md",
@@ -244,9 +246,6 @@
     "课程-计算机科学/AI/Datawhale-HappyLLM.md",
     "AI/@-AI杂项/大模型面试/大模型面试-1.md",
     "AI/大模型理论/大模型的完整训练流程.md",
-    "AI/大模型理论/大模型的完整推理流程.md",
-    "AI/大模型理论/模型结构/大模型归一化方法.md",
-    "AI/大模型理论/模型结构/Transformer基础.md",
     "？/代理/GFW攻防",
     "杂项/QQ机器人/Rookie项目",
     "？/代理/代理工具",
