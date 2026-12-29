@@ -15,7 +15,10 @@
               "state": {
                 "file": "AI/大模型理论/模型结构/Transformer基础.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Transformer基础"
@@ -221,9 +224,11 @@
   "active": "4c5d0f4f9e9d4a4d",
   "lastOpenFiles": [
     "AI/大模型理论/模型结构/大模型归一化方法.md",
-    "AI/大模型理论/Scaling-Laws.md",
+    "AI/大模型理论/模型结构/位置编码.md",
+    "AI/大模型理论/模型结构/MoE.md",
     "AI/大模型理论/模型结构/RoPE.md",
     "AI/大模型理论/模型结构/Transformer基础.md",
+    "AI/大模型理论/Scaling-Laws.md",
     "AI/DeepML/DeepML-深度学习.md",
     "AI/DeepML/DeepML-线性代数.md",
     "AI/Infra/模型量化.md",
@@ -244,8 +249,6 @@
     "杂项/血族/命运之塔档案.md",
     "科研/顶会下毒指北.md",
     "科研/k-plex/A-kplex已知性质.md",
-    "科研/k-plex/B-2021-Chang-kPlexS.md",
-    "科研/k-plex/B-2023-Wang-DegenGap.md",
     "？/代理/GFW攻防",
     "杂项/QQ机器人/Rookie项目",
     "？/代理/代理工具",
