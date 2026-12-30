@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AI/大模型理论/模型结构/Transformer基础.md",
+                "file": "杂项/血族/知识库计划.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Transformer基础"
+              "title": "知识库计划"
             }
           }
         ]
@@ -147,7 +147,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "AI/大模型理论/模型结构/Transformer基础.md",
+                "file": "杂项/血族/知识库计划.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -223,11 +223,12 @@
   },
   "active": "4c5d0f4f9e9d4a4d",
   "lastOpenFiles": [
+    "杂项/血族/命运之塔档案.md",
+    "AI/大模型理论/模型结构/Transformer基础.md",
     "AI/大模型理论/模型结构/大模型归一化方法.md",
     "AI/大模型理论/模型结构/位置编码.md",
     "AI/大模型理论/模型结构/MoE.md",
     "AI/大模型理论/模型结构/RoPE.md",
-    "AI/大模型理论/模型结构/Transformer基础.md",
     "AI/大模型理论/Scaling-Laws.md",
     "AI/DeepML/DeepML-深度学习.md",
     "AI/DeepML/DeepML-线性代数.md",
@@ -246,7 +247,6 @@
     "科研/prompts.md",
     "杂项/血族/网络协议时序.md",
     "杂项/血族/知识库计划.md",
-    "杂项/血族/命运之塔档案.md",
     "科研/顶会下毒指北.md",
     "科研/k-plex/A-kplex已知性质.md",
     "？/代理/GFW攻防",
